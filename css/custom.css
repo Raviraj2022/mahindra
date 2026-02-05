@@ -275,7 +275,7 @@ html {
 }
 .list-map{
 	/* margin:0 0 20px 0!important; */
-	padding: 20px !important;
+	padding: 60px !important;
 	columns: 2;
   -webkit-columns: 2;
   -moz-columns: 2;
@@ -1714,7 +1714,7 @@ textarea {
 	align-self: auto!important;
 }
 .modal-content .mb-r img{
-	height: 20px;
+	height: 35px;
 	margin:0 auto 10px auto;
 }
 .modal-content .mb-r .m-call{
@@ -2208,7 +2208,7 @@ line-height: 35px;
 
 
 .grecaptcha-badge { opacity:0;}
-.logo img{max-width: 150px;}
+.logo img{max-width: 250px;}
 .btn-dark {
  color: #000;
 background-color: #e5bc6b;
